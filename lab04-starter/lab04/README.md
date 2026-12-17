@@ -2,9 +2,9 @@
 
 | | |
 |---|---|
-| **Name** | _your full name_ |
-| **Nickname** | _your nickname_ |
-| **Student ID** | _6xxxxxxxx_ |
+| **Name** | Myat Phone Han |
+| **Nickname** | Justin |
+| **Student ID** | 692115508 |
 | **Section** | 701 |
 
 ## How to run
@@ -21,8 +21,15 @@ npm start        # http://localhost:3000   (stop with Ctrl + C)
 
 | Request | Answer |
 |---|---|
+| `GET /api/hello` | 200, a hello message |
 | `GET /api/shop` | 200, the shop |
-| _add one row for each of your routes_ | |
+| `GET /api/menu` | 200, all 9 items |
+| `GET /api/menu?category=drink` | 200, only the items in that category |
+| `GET /api/menu/:id` | 200, one item · 404 `{ error }` if the id is unknown |
+| `POST /api/orders` | 201, the new order · 400 `{ error }` for an unknown item or a bad qty |
+| `GET /api/orders` | 200, an array of all orders |
+| `DELETE /api/orders/:id` | 204, no body · 404 `{ error }` if the order is unknown |
+| any other `/api` address | 404 `{ error: "No route METHOD /path" }` |
 
 ## Screenshot
 
@@ -32,8 +39,8 @@ _Order two items on your page and take a screenshot: save it as `screenshot.png`
 
 ## What I learned today
 
-_Write 2–3 sentences in your own words: what is the difference between 400 and 404? Why are your orders gone after a restart?_
+400 means the request is bad. 404 means the thing you asked for doesn't exist. The orders disappear after a restart because the order is only stored in the javascript array which resets when app.js restarts.
 
 ## AI-use statement
 
-_Did you use an AI tool in this lab? If yes, which one and for what. If no, write "No AI tools used."_
+Used Claude to explain how to write some code in app.js and used it to clearly show me the API requests and answers i need to check
