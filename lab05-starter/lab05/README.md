@@ -2,9 +2,9 @@
 
 | | |
 |---|---|
-| **Name** | _your full name_ |
-| **Nickname** | _your nickname_ |
-| **Student ID** | _6xxxxxxxx_ |
+| **Name** | Myat Phone Han |
+| **Nickname** | Justin |
+| **Student ID** | 692115508 |
 | **Section** | 701 |
 
 ## How to run
@@ -31,8 +31,8 @@ _Take a screenshot of your /menu page: save it as `screenshot.png` in lab05 and 
 
 ## What I learned today
 
-_Write 2–3 sentences in your own words: what is the difference between `<% %>`, `<%= %>` and `<%- %>`? Why do we use partials?_
+`<% %>` runs code such as loop or if, `<%= %>` shows a value on the page, and `<%- %>` is used to include partials. Partials let us write the header and footer once and use them on every page, so a change only has to be made in one place.
 
 ## AI-use statement
 
-_Did you use an AI tool in this lab? If yes, which one and for what. If no, write "No AI tools used."_
+I used Claude for debugging and explantion for the instructions on task 6
