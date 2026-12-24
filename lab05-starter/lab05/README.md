@@ -21,7 +21,11 @@ npm start        # http://localhost:3000   (stop with Ctrl + C)
 | Address | Template | Data it gets |
 |---|---|---|
 | `/` | `home.ejs` | `title`, `shop` |
-| _add one row for each of your routes_ | | |
+| `/menu` | `menu.ejs` | `title`, `items` (all 9 items) |
+| `/menu?category=drink` | `menu.ejs` | `title`, `items` (only that category) |
+| `/menu/:id` (e.g. `/menu/F01`) | `item.ejs` | `title`, `item` |
+| `/about` | `about.ejs` | `title`, `shop` |
+| any other address, or an unknown item id (status 404) | `404.ejs` | `title` |
 
 ## Screenshot
 
